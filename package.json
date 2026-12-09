@@ -1,0 +1,7 @@
+{
+  "name": "porquinho",
+  "private": true,
+  "type": "module",
+  "scripts": { "push": "node scripts/send-push.mjs" },
+  "dependencies": { "web-push": "^3.6.7" }
+}

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a8c3d4"/>
+      <stop offset="0.45" stop-color="#dbd6df"/>
+      <stop offset="0.75" stop-color="#eec6c7"/>
+      <stop offset="1" stop-color="#db88a4"/>
+    </linearGradient>
+    <linearGradient id="pig" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd3e4"/>
+      <stop offset="1" stop-color="#ff9cc2"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <!-- coin -->
+  <circle cx="300" cy="118" r="44" fill="#fff6c9" stroke="#f2c96b" stroke-width="10"/>
+  <rect x="262" y="160" width="76" height="12" rx="6" fill="#c2577f" opacity=".0"/>
+  <!-- legs -->
+  <rect x="150" y="350" width="44" height="66" rx="20" fill="#f487b2"/>
+  <rect x="300" y="350" width="44" height="66" rx="20" fill="#f487b2"/>
+  <!-- ears -->
+  <path d="M150 178 L168 112 L222 160 Z" fill="#f487b2" stroke-linejoin="round" stroke="#f487b2" stroke-width="16"/>
+  <!-- tail -->
+  <path d="M418 268 q40 -10 30 22 q-8 22 -28 4" fill="none" stroke="#f487b2" stroke-width="12" stroke-linecap="round"/>
+  <!-- body -->
+  <ellipse cx="262" cy="282" rx="168" ry="122" fill="url(#pig)"/>
+  <!-- coin slot -->
+  <rect x="226" y="180" width="76" height="13" rx="6.5" fill="#c2577f"/>
+  <!-- snout -->
+  <ellipse cx="118" cy="286" rx="42" ry="34" fill="#ff8fbb" stroke="#f06aa0" stroke-width="6"/>
+  <ellipse cx="104" cy="286" rx="7" ry="11" fill="#c2577f"/>
+  <ellipse cx="132" cy="286" rx="7" ry="11" fill="#c2577f"/>
+  <!-- eye -->
+  <circle cx="188" cy="240" r="11" fill="#3b2a44"/>
+  <circle cx="191" cy="236" r="3.5" fill="#fff"/>
+  <!-- cheek -->
+  <ellipse cx="200" cy="292" rx="20" ry="11" fill="#ff7aac" opacity=".45"/>
+  <!-- sparkle -->
+  <path d="M400 120 l8 22 22 8 -22 8 -8 22 -8 -22 -22 -8 22 -8z" fill="#ffffff" opacity=".9"/>
+</svg>
