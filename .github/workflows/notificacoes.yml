@@ -1,0 +1,40 @@
+name: Notificações do Porquinho
+
+on:
+  schedule:
+    - cron: '0 12 * * *'
+  workflow_dispatch:
+    inputs:
+      mensagem:
+        description: 'Enviar agora qual notificação? (test, 15, 17 ou 1)'
+        required: false
+        default: 'test'
+
+permissions:
+  contents: write
+
+jobs:
+  enviar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install --no-audit --no-fund
+      - name: Enviar notificação
+        env:
+          PUSH_CONFIG: ${{ secrets.PUSH_CONFIG }}
+          FORCE_MESSAGE: ${{ github.event.inputs.mensagem }}
+        run: node scripts/send-push.mjs
+      - name: Manter ativo
+        if: github.event_name == 'schedule'
+        run: |
+          if [ "$(TZ=America/Sao_Paulo date +%d)" = "01" ]; then
+            date -u +%Y-%m-%dT%H:%M:%SZ > .ultima-execucao
+            git config user.name "porquinho-bot"
+            git config user.email "porquinho-bot@users.noreply.github.com"
+            git add .ultima-execucao
+            git commit -m "Manter notificações ativas" || true
+            git push || true
+          fi
