@@ -286,3 +286,21 @@ code.blk { display: block; background: #f3eef6; border-radius: 12px; padding: 10
 
 .lg { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12.5px; color: var(--ink-2); margin: 4px 2px 8px; }
 .lg span { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+.ask { position: fixed; inset: 0; z-index: 70; background: rgba(59,42,68,.35); display: grid; place-items: center; padding: 24px; }
+.ask-card { background: #fff; border-radius: 24px; padding: 20px; width: min(360px, 100%); box-shadow: 0 20px 50px -20px rgba(59,42,68,.5); }
+.ask-card p { margin: 0 0 16px; font-size: 16px; line-height: 1.45; }
+
+/* ---------- investimentos ---------- */
+.tabbar { padding: 0 6px; gap: 2px; }
+.tab { flex: 1 1 0; width: auto; min-width: 0; font-size: 10.5px; white-space: nowrap; }
+.tab span { overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.fab { flex: none; margin-left: 2px; margin-right: 2px; }
+.invhero { background: linear-gradient(135deg, #6f8fc4 0%, #8fb3dc 40%, #b9a9d6 75%, #e7a2bd 100%); box-shadow: 0 18px 40px -16px rgba(115, 143, 189, .75); }
+.invstrip { display: flex; align-items: center; gap: 12px; width: 100%; margin-top: 12px; padding: 12px 14px; border-radius: 20px; background: #eef3fb; color: var(--ink); text-align: left; }
+.invstrip .ic { width: 40px; height: 40px; border-radius: 13px; background: #fff; display: grid; place-items: center; font-size: 19px; flex: none; }
+.invstrip .t { flex: 1; min-width: 0; }
+.invstrip small { display: block; font-size: 12px; color: var(--ink-2); }
+.invstrip b { font-size: 16px; color: #5c7fb5; }
+.invstrip .chev { color: var(--muted); font-size: 20px; }
+.tx .amt.inv { color: #5c7fb5; }
+.tag.inv { background: #e8eefa; color: var(--blue); }
